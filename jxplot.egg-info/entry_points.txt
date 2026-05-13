@@ -1,0 +1,3 @@
+[console_scripts]
+jxeplot = jxplot.extract_cli:main
+jxvplot = jxplot.viz_cli:main
